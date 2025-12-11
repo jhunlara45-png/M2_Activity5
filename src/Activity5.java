@@ -1,5 +1,4 @@
 //For loop function
-//import java.util.Scanner;
 
 public class Activity5 {
 
